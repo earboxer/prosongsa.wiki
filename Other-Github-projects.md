@@ -2,9 +2,9 @@ https://github.com/elainewlin/MusicParsed - Essentially does the same thing as w
 
 https://github.com/einaregilsson/printmysongs - makes things look nice
 
-
-https://github.com/einaregilsson/chord.js - rendering chords - MIT license
-
-https://github.com/davidpots/fretboard - rendering chords
-
-https://github.com/acspike/ChordJS - rendering chords - Licensed under the GPL
+### Rendering Chords
+|github|input|output|License|
+|---|---|---|---|
+| https://github.com/einaregilsson/chord.js|positions, fingering        |Canvas|MIT|
+|https://github.com/davidpots/fretboard    | ASCII fret                 | SVG  |???|
+|https://github.com/acspike/ChordJS        |markup: positions, fingering|Canvas|GPL|
